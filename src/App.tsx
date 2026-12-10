@@ -1,56 +1,17 @@
 import { useEffect, useRef, useState } from "react";
-import road from "../assets/features-bg.jpg";
-import village from "../assets/gallery-bg.jpg";
-import forest from "../assets/about-bg.jpg";
-import back from "../assets/screen-1.jpg";
-import front from "../assets/screen-2.jpg";
-import side from "../assets/screen-3.jpg";
-import story from "../assets/story-bg.jpg";
-import contacts from "../assets/contacts-bg.jpg";
-import ob0 from "../OBEREJ/0.jpg";
-import ob1 from "../OBEREJ/1.jpg";
-import ob2 from "../OBEREJ/2.jpg";
-import ob3 from "../OBEREJ/3.jpg";
-import ob4 from "../OBEREJ/4.jpg";
-import ob5 from "../OBEREJ/5.jpg";
-import ob6 from "../OBEREJ/6.jpg";
-import ob7 from "../OBEREJ/7.jpg";
-import ob8 from "../OBEREJ/8.jpg";
-import ob9 from "../OBEREJ/9.jpg";
-import ob11 from "../OBEREJ/11.jpg";
-import ob12 from "../OBEREJ/12.jpg";
-import ob13 from "../OBEREJ/13.jpg";
-import ob14 from "../OBEREJ/14.jpg";
-import ob15 from "../OBEREJ/15.jpg";
-import ob16 from "../OBEREJ/16.jpg";
-import ob17 from "../OBEREJ/17.jpg";
-import ob18 from "../OBEREJ/18.jpg";
+import road from "../assets/road.jpg";
+import village from "../assets/village.jpg";
+import forest from "../assets/forest.jpg";
+import door from "../assets/door.jpg";
+import contact from "../assets/contact.jpg";
+import camp from "../assets/camp.jpg";
+import story from "../assets/story.jpg";
+import contacts from "../assets/squad.jpg";
 
 const slides = [
-  { value: "road", label: "Дорога", src: road, alt: "Двое бойцов у внедорожника на ночной лесной дороге" },
-  { value: "village", label: "Деревня", src: village, alt: "Отряд ведёт огонь у заброшенных деревянных домов" },
-  { value: "forest", label: "Лес", src: forest, alt: "Четверо бойцов с фонарями в ночном лесу" },
-];
-
-const oberej = [
-  { src: ob6, label: "Высадка", caption: "Вертолёт", alt: "Четверо бойцов идут от вертолёта на закате" },
-  { src: ob7, label: "Часовня", caption: "Подход", alt: "Отряд идёт по снегу к деревянной часовне" },
-  { src: ob9, label: "Изба", caption: "Пост", alt: "Четверо бойцов стоят у избы и бронемашины" },
-  { src: ob8, label: "Привал", caption: "Костёр", alt: "Отряд сидит у костра, за спиной бронемашина" },
-  { src: ob5, label: "Дорога", caption: "Ночь", alt: "Двое бойцов у бронемашины на заснеженной дороге" },
-  { src: ob4, label: "Машина", caption: "Двое", alt: "Двое бойцов целятся на фоне бронемашины" },
-  { src: ob0, label: "Периметр", caption: "Контакт", alt: "Четверо бойцов ведут огонь у бронемашины в лесу" },
-  { src: ob1, label: "Лес", caption: "Залп", alt: "Четверо бойцов стреляют между заснеженных деревьев" },
-  { src: ob12, label: "Двое", caption: "Лес", alt: "Двое бойцов ведут огонь между стволами" },
-  { src: ob17, label: "Мост", caption: "Река", alt: "Двое бойцов стреляют у деревянного моста" },
-  { src: ob2, label: "Деревня", caption: "Рывок", alt: "Отряд бежит по снегу и стреляет у изб" },
-  { src: ob3, label: "Дым", caption: "Улицы", alt: "Отряд ведёт огонь в дыму между избами" },
-  { src: ob11, label: "Один", caption: "Деревня", alt: "Боец стреляет на фоне заснеженных изб" },
-  { src: ob15, label: "Порог", caption: "Изба", alt: "Боец стреляет из дверного проёма избы" },
-  { src: ob14, label: "Пожар", caption: "Изба", alt: "Боец стреляет на фоне горящей избы" },
-  { src: ob13, label: "Часовня", caption: "Один", alt: "Боец стреляет в метели у каменной часовни" },
-  { src: ob16, label: "Снег", caption: "Машина", alt: "Боец стреляет рядом с бронемашиной в снегопад" },
-  { src: ob18, label: "Капот", caption: "Контакт", alt: "Боец стреляет на фоне заснеженной бронемашины" },
+  { value: "road", label: "Дорога", src: road, alt: "Двое бойцов у бронемашины на заснеженной дороге" },
+  { value: "village", label: "Деревня", src: village, alt: "Отряд бежит по снегу и ведёт огонь у заброшенных изб" },
+  { value: "forest", label: "Лес", src: forest, alt: "Четверо бойцов ведут огонь в заснеженном лесу" },
 ];
 
 const facts = [
@@ -277,7 +238,7 @@ export default function App() {
 
         <section className="chapter is-flip" id="features">
           <figure className="chapter-media">
-            <img src={forest} width="1280" height="722" alt="Ночной лес, группа с включёнными фонарями" />
+            <img src={forest} width="1792" height="1008" alt="Четверо бойцов ведут огонь в заснеженном лесу" />
           </figure>
           <div className="chapter-copy">
             <p className="index">02 — Наши отличия</p>
@@ -309,26 +270,26 @@ export default function App() {
             <Terminal />
           </div>
           <figure className="chapter-media">
-            <img src={story} width="1310" height="1201" alt="Вертолёт над лесом в сумерках" />
+            <img src={story} width="1792" height="1008" alt="Отряд идёт от вертолёта на закате" />
           </figure>
         </section>
 
         <section className="band" id="gallery">
           <div className="wrap">
-            <p className="index">04 — Дизайн бойца</p>
+            <p className="index">04 — Отряд</p>
             <h2>Галерея</h2>
             <div className="shots">
               <figure className="shot">
-                <img src={back} width="1872" height="1056" alt="Боец Sector 7 со спины, в шлеме и с винтовкой" />
-                <figcaption><span>01</span>Спина</figcaption>
+                <img src={door} width="1792" height="1008" alt="Боец стреляет из дверного проёма избы" />
+                <figcaption><span>01</span>Порог</figcaption>
               </figure>
               <figure className="shot">
-                <img src={front} width="1872" height="1056" alt="Боец Sector 7 анфас, с зелёным забралом" />
-                <figcaption><span>02</span>Лицевая</figcaption>
+                <img src={contact} width="1792" height="1008" alt="Четверо бойцов ведут огонь у бронемашины в лесу" />
+                <figcaption><span>02</span>Контакт</figcaption>
               </figure>
               <figure className="shot">
-                <img src={side} width="1872" height="1056" alt="Боец Sector 7 в три четверти" />
-                <figcaption><span>03</span>Три четверти</figcaption>
+                <img src={camp} width="1792" height="1008" alt="Отряд сидит у костра, за спиной бронемашина" />
+                <figcaption><span>03</span>Привал</figcaption>
               </figure>
             </div>
 
@@ -337,41 +298,28 @@ export default function App() {
               <h2>Локации</h2>
             </div>
             <div className="shots">
-              <figure className="shot shot-place">
-                <img src={forest} width="1280" height="722" alt="Ночной лес, группа с включёнными фонарями" />
-                <figcaption><span>Лес</span>Ночной дозор</figcaption>
+              <figure className="shot">
+                <img src={forest} width="1792" height="1008" alt="Четверо бойцов ведут огонь в заснеженном лесу" />
+                <figcaption><span>Лес</span>Залп</figcaption>
               </figure>
-              <figure className="shot shot-place">
-                <img src={village} width="1280" height="722" alt="Заброшенная деревня, отряд ведёт огонь" />
-                <figcaption><span>Деревня</span>Контакт</figcaption>
+              <figure className="shot">
+                <img src={village} width="1792" height="1008" alt="Отряд бежит по снегу и ведёт огонь у заброшенных изб" />
+                <figcaption><span>Деревня</span>Рывок</figcaption>
               </figure>
-              <figure className="shot shot-place">
-                <img src={road} width="1280" height="635" alt="Лесная дорога, внедорожник и двое бойцов" />
-                <figcaption><span>Дорога</span>Периметр</figcaption>
+              <figure className="shot">
+                <img src={road} width="1792" height="1008" alt="Двое бойцов у бронемашины на заснеженной дороге" />
+                <figcaption><span>Дорога</span>Ночь</figcaption>
               </figure>
-            </div>
-
-            <div className="subhead">
-              <p className="index">06 — Отряд</p>
-              <h2>Оберег</h2>
-            </div>
-            <div className="shots">
-              {oberej.map((item) => (
-                <figure className="shot shot-op" key={item.src}>
-                  <img src={item.src} width="1792" height="1008" alt={item.alt} loading="lazy" />
-                  <figcaption><span>{item.label}</span>{item.caption}</figcaption>
-                </figure>
-              ))}
             </div>
           </div>
         </section>
 
         <section className="chapter is-flip" id="contacts">
           <figure className="chapter-media">
-            <img src={contacts} width="1872" height="1056" alt="Отряд в снегу, кадр со спины" />
+            <img src={contacts} width="1792" height="1008" alt="Четверо бойцов стоят у избы и бронемашины" />
           </figure>
           <div className="chapter-copy">
-            <p className="index">07 — Связь</p>
+            <p className="index">06 — Связь</p>
             <h2>Остались вопросы про проект?</h2>
             <p>Новости разработки и материалы Sector 7 выходят в этих каналах.</p>
             <div className="channels">

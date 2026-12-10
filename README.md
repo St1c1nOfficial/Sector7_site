@@ -4,7 +4,7 @@ Official landing page for **Sector 7** — a cooperative tactical horror. Modern
 
 **by St1c1n**
 
-![Боец Sector 7, три четверти](assets/screen-3.jpg)
+![Отряд идёт к часовне](assets/hero.jpg)
 
 ## Links
 
@@ -23,43 +23,19 @@ Official landing page for **Sector 7** — a cooperative tactical horror. Modern
 
 Closed ground. Missing people. Signals from places that should no longer exist.
 
-The page is one screen-story: operation brief, locations, features, a field terminal, fighter turnaround, and contacts. Copy is in Russian. Age mark on the page: 18+.
+The page is one screen-story: operation brief, locations, features, a field terminal, a short squad row, and contacts. Copy is in Russian. Age mark on the page: 18+.
 
 - Cooperative, 1–4
 - Tactical horror
 - Readiness shown on the page: 15%
 
-## Screenshots
+## Frames
 
-Fighter turnaround. Same soldier, same light, dark background. These are the frames in the gallery.
+Nine photographs, each with one job. The first screen is above.
 
-| Спина | Лицевая | Три четверти |
+| Сюжет | Контакты | Привал |
 |---|---|---|
-| ![Спина](assets/screen-1.jpg) | ![Лицевая](assets/screen-2.jpg) | ![Три четверти](assets/screen-3.jpg) |
-
-Locations used on the page:
-
-| Лес | Деревня | Дорога |
-|---|---|---|
-| ![Лес](assets/about-bg.jpg) | ![Деревня](assets/gallery-bg.jpg) | ![Дорога](assets/features-bg.jpg) |
-
-| Сюжет | Контакты |
-|---|---|
-| ![Вертолёт](assets/story-bg.jpg) | ![Отряд в снегу](assets/contacts-bg.jpg) |
-
-The first screen uses `assets/hero.jpg`.
-
-### Оберег
-
-New squad frames from `OBEREJ`. Same four fighters, snow, the armored truck. The full set is on the gallery.
-
-| Вертолёт | Часовня | Привал |
-|---|---|---|
-| ![Отряд у вертолёта](OBEREJ/6.jpg) | ![Подход к часовне](OBEREJ/7.jpg) | ![Костёр](OBEREJ/8.jpg) |
-
-| Периметр | Порог | Мост |
-|---|---|---|
-| ![Контакт у машины](OBEREJ/0.jpg) | ![Дверной проём](OBEREJ/15.jpg) | ![Река](OBEREJ/17.jpg) |
+| ![Вертолёт](assets/story.jpg) | ![Отряд у избы](assets/squad.jpg) | ![Костёр](assets/camp.jpg) |
 
 ## Repository structure
 
@@ -69,24 +45,19 @@ New squad frames from `OBEREJ`. Same four fighters, snow, the armored truck. The
 ├── src/                # React page
 │   ├── App.tsx
 │   └── main.tsx
-├── assets/             # Hero, fighter, locations
-│   ├── hero.jpg
-│   ├── screen-1.jpg    # Спина
-│   ├── screen-2.jpg    # Лицевая
-│   ├── screen-3.jpg    # Три четверти
-│   ├── about-bg.jpg    # Лес
-│   ├── features-bg.jpg # Дорога
-│   ├── gallery-bg.jpg  # Деревня
-│   ├── story-bg.jpg    # Вертолёт
-│   └── contacts-bg.jpg # Отряд в снегу
-├── OBEREJ/             # Squad frames, 18 shots
-│   ├── 0.jpg … 9.jpg
-│   └── 11.jpg … 18.jpg
+├── assets/
+│   ├── hero.jpg        # Первый экран, часовня
+│   ├── road.jpg        # Дорога
+│   ├── village.jpg     # Деревня
+│   ├── forest.jpg      # Лес
+│   ├── door.jpg        # Порог
+│   ├── contact.jpg     # Контакт
+│   ├── camp.jpg        # Привал
+│   ├── story.jpg       # Вертолёт
+│   └── squad.jpg       # Контакты
 ├── package.json
 └── README.md
 ```
-
-`assets/PUT_IMAGES_HERE.txt` lists frames that can still be replaced in place. The site picks up a file when the name stays the same.
 
 ## Local preview
 
